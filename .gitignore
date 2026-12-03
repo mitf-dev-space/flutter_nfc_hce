@@ -28,3 +28,11 @@ migrate_working_dir/
 .dart_tool/
 .packages
 build/
+
+# Environment files hold credentials: never commit them
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
